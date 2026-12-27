@@ -1,0 +1,1 @@
+# O-zingizning-obyektlar-bazangizni-qo-lda-quring
